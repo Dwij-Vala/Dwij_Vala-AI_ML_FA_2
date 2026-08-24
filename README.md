@@ -2,9 +2,6 @@
 
 ### AI-Powered Elderly Fall Detection and Activity Recognition
 
-**Author:** Dwij Vala  
-**Email:** your-email@example.com
-
 SafeFall AI is a computer vision and deep learning project built for the **IB Career-related Studies Artificial Intelligence FA-2**.
 
 The goal is simple: use a camera feed or uploaded media to identify human activity, detect potentially dangerous falls, and present the results through an interactive Streamlit dashboard.
@@ -763,7 +760,7 @@ The project uses the **IMVIA Fall Detection Dataset** as its primary dataset.
 **Artificial Intelligence**  
 **Machine Learning & Deep Learning FA-2**
 
-**Email:** your-email@example.com
+**Email:** dwij.vala30@gmail.com
 
 ---
 
