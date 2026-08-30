@@ -566,7 +566,8 @@ The raw dataset is not required for normal model inference once the trained mode
 ### Live Application
 
 **Streamlit:**  
-[ADD YOUR STREAMLIT URL HERE]
+https://safefall-ai-estqltdbaguyajdpnwqr67.streamlit.app/
+
 
 ---
 
